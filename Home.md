@@ -4,9 +4,9 @@ Here's where we'll mark who's the Taskmaster each day.
 
 4/20: TM = Lauren Smith; Pair Programmers = Maria (Navigator) and Tiffany (Driver)
 
-4/21: TM = Kevin O'Brien; Pair Programmers = 
+4/21: TM = Kevin O'Brien; Pair Programmers = Lauren and Tiffany
 
-4/22:
+4/22: TM = Tiffany Vuong; Pair Programmers =
 
 4/25:
 
