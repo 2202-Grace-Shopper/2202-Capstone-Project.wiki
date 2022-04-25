@@ -6,9 +6,9 @@ Here's where we'll mark who's the Taskmaster each day.
 
 4/21: TM = Kevin O'Brien; Pair Programmers = Lauren and Tiffany
 
-4/22: TM = Tiffany Vuong; Pair Programmers =
+4/22: TM = Tiffany Vuong; Pair Programmers = Tiffany and Lauren <-- this was the last day Maria was a contributor on this project
 
-4/25:
+4/25: TM = Lauren Smith; Pair Programmers = Tiffany and Lauren
 
 4/26:
 
