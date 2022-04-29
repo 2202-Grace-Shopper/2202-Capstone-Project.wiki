@@ -14,7 +14,7 @@ Here's where we'll mark who's the Taskmaster each day.
 
 4/27: TM = Tiffany Vuong; Pair Programmers = Tiffany (Driver) & Kevin (Navigator)
 
-4/28: TM = Lauren Smith; Pair Programmers = Team
+4/28: TM = Lauren Smith; Pair Programmers = Kevin driving while Tiffany and Lauren assist with Cart component
 
 4/29: TM = 
 
